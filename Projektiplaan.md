@@ -1,5 +1,6 @@
-Projekt: personaalse treeningkava tellimine treenerilt läbi veebikeskkonna
-Meeskond: Evelin Veermets, Ly Tempel, Kristel Merilain
+**Projekt:** personaalse treeningkava tellimine treenerilt läbi veebikeskkonna
+
+**Meeskond: **Evelin Veermets, Ly Tempel, Kristel Merilain
 
 Veebikeskkonna arendus koosneb kolmest iteratsioonist, millest igaüks eraldi koosneb omakorda ärianalüüsist, süsteemianalüüsist ning arendusest ja sellega seotud tegevustest (testimine jms). Etappe on kohaldatud vastavalt olukorra muutumisele.
 

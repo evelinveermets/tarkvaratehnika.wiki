@@ -27,18 +27,30 @@ Teenusepakkuja (edaspidi: treener) vaated mock-upidena
  
 ## 2. Iteratsioon - Veebilehe tegemine, Backend ja Frontend liidestus
 Veebilehe esialgse UI loomine kliendile.
+
 1. Küsimustiku loomine veebilehele
+
 2. Küsimustikku sisestatud andmete salvestamine
+
 3. Arve koostamine ja saatmine kliendile
+
 4. Arve tasumise/mitte tasumise registreerimine
 
-Kasutaja sisselogimine ja registreerimine					
+
+Kasutaja sisselogimine ja registreerimine
+					
 1. Registreerimise lehekülje loomine (sisestusväljad: e-mail, parool) 
-2. Kasutaja autentimine (veasõnumite edastamine registreerimisel)			
-   a. veasõnum vale emaili korra					
+
+2. Kasutaja autentimine (veasõnumite edastamine registreerimisel)
+			
+   a. veasõnum vale emaili korra		
+			
    b. veasõnum vale kasutajanime korral
+
 3. Sisselogimislehekülje loomine (sisestusväljad: e-mail, parool)
+
 4. Teavitussõnumi lisamine
+
 
 ## 3. Iteratsioon - API Mailchimp, Sendsmaily
 Backendi ja frontendi omavaheline integreerimine.

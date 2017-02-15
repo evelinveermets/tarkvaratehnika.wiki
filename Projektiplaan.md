@@ -1,0 +1,45 @@
+Projekt: personaalse treeningkava tellimine treenerilt läbi veebikeskkonna
+Meeskond: Evelin Veermets, Ly Tempel, Kristel Merilain
+
+Veebikeskkonna arendus koosneb kolmest iteratsioonist, millest igaüks eraldi koosneb omakorda ärianalüüsist, süsteemianalüüsist ning arendusest ja sellega seotud tegevustest (testimine jms). Etappe on kohaldatud vastavalt olukorra muutumisele.
+
+# Iteratsioonid
+## 1.Iteratsioon – Veebilehe Mock-up ja esialgne funktsionaalsus
+Teenuseotsija (edaspidi: klient) vaated mock-upidena
+1. Klient saab registreerida kasutajaks (tegevuse vaated, registreerimise algus- ja lõpulehed, veakäsitlus (sh. e-maili korrektsus))
+2. Klient saab sisestada andmeid, st. täita küsimustikku 
+3. Klient saab valida endale treeneri
+4. Klient saab tutvuda näidiskavadega ja hinnakirjaga
+5. Klient saab tasuda arve
+6. Klient saab anda tagasisidet
+
+Teenusepakkuja (edaspidi: treener) vaated mock-upidena
+1. Treener saab vaadata talle laekunud klientide küsimustikke
+2. Treener saab kontakteeruda kliendiga (võimalikeks lisaküsimusteks)
+3. Treener saab kontrollida arve tasumist
+4. Treener saab edastada personaalselt koostatud kava kliendile
+ 
+## 2. Iteratsioon - Veebilehe tegemine, Backend ja Frontend liidestus
+Veebilehe esialgse UI loomine kliendile.
+1. Küsimustiku loomine veebilehele
+2. Küsimustikku sisestatud andmete salvestamine
+3. Arve koostamine ja saatmine kliendile
+4. Arve tasumise/mitte tasumise registreerimine
+
+Kasutaja sisselogimine ja registreerimine					
+1. Registreerimise lehekülje loomine (sisestusväljad: e-mail, parool) 
+2. Kasutaja autentimine (veasõnumite edastamine registreerimisel)			
+   a. veasõnum vale emaili korra					
+   b. veasõnum vale kasutajanime korral
+3. Sisselogimislehekülje loomine (sisestusväljad: e-mail, parool)
+4. Teavitussõnumi lisamine
+
+## 3. Iteratsioon - API Mailchimp, Sendsmaily
+Backendi ja frontendi omavaheline integreerimine.
+
+					
+				
+			
+		
+
+

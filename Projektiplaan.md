@@ -6,11 +6,17 @@ Veebikeskkonna arendus koosneb kolmest iteratsioonist, millest igaüks eraldi ko
 # Iteratsioonid
 ## 1.Iteratsioon – Veebilehe Mock-up ja esialgne funktsionaalsus
 Teenuseotsija (edaspidi: klient) vaated mock-upidena
+
 1. Klient saab registreerida kasutajaks (tegevuse vaated, registreerimise algus- ja lõpulehed, veakäsitlus (sh. e-maili korrektsus))
+
 2. Klient saab sisestada andmeid, st. täita küsimustikku 
+
 3. Klient saab valida endale treeneri
+
 4. Klient saab tutvuda näidiskavadega ja hinnakirjaga
+
 5. Klient saab tasuda arve
+
 6. Klient saab anda tagasisidet
 
 Teenusepakkuja (edaspidi: treener) vaated mock-upidena

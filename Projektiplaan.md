@@ -61,6 +61,9 @@ Veebikeskkonna arendus koosneb kolmest iteratsioonist, millest igaüks eraldi ko
 
 ## 3. Iteratsioon - API Mailchimp, Sendsmaily
 Backendi ja frontendi omavaheline integreerimine.
+Kasutaja ja treeneri omavaheline suhtlemisvõimalus.
+Kasutaja ja treeneril võimalus pildi lisamiseks.
+
 
 					
 				

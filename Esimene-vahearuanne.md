@@ -61,7 +61,7 @@ Koostöös: Iganädalased kokkusaamised, et projektiga tekkinud küsimusi ja pro
 ### Tekkinud probleemid/küsimused: 
 1. Panga makselingid, kuidas suunata klient internetipanka ja koostada eeltäidetud maksevorm
 2. Kuidas veebilehele teha kliendi-treeneri vaheline suhtlus?
-3. Treeneri nimel klikates, tuleb alla treeneri kohta tutvustus.
+3. Treeneri nimel klikates tuleb alla treeneri kohta tutvustus.
 4. Arve koostamine ja saatmine e-mailile, kuidas teha?
 
 ### Lühike ülevaade projekti seisust: 

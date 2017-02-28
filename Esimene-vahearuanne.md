@@ -1,4 +1,4 @@
-### User storyd
+### User storyd:
 **Kliendina:**
 
 1. Kliendina soovin mugavalt registreerida kasutajaks, et saaksin tellida toitumis- või/ja treeningkava.

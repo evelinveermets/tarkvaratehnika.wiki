@@ -1,20 +1,37 @@
 Kliendina:
+
 1. Kliendina soovin mugavalt registreerida kasutajaks, et saaksin tellida toitumis- või/ja treeningkava.
+
 	Taskid: Klienti teavitatakse valede andmete sisestamisel. 
+
 		Kliendi andmete salvestamine andmebaasi.
+
 2. Kliendina soovin sisestada andmeid, et saaksin esitada küsimustiku kava tellimiseks.
+
 	Task: Kliendi küsimustiku salvestamine andmebaasi.
+
 3. Kliendina soovin valida treeneri, et mulle koostaks kava minule sobiv treener.
+
 	Task: Kliendi valitud treeneri salvestamine andmebaasi.
+
 	         Treenerite andmete sisestamine ja kuvamine.
+
 4. Kliendina soovin tutvuda näidiskavadega, et saada aimu milliste kavade koostamisega firma tegeleb.
+
 	Task: Näidiskavade koostamine ja kuvamine
+
 5. Kliendina soovin tutvuda hinnakirjaga, et saada teada kava koostamise hind.
+
 	Task: Hinnakirja koostamine ja kuvamine.
+
 6. Kliendina soovin valida makseviisi, et tasuda arve.
+
 	Task: Makseviiside loetelu koostamine ja kuvamine
+
 7. Kliendina soovin anda tagasisidet, et saada edaspidi paremat teenust.
+
 	Task: Tagasiside vormi koostamine ja tagasiside salvestamine andmebaasi.
+
 
 Treenerina:
 1. Treenerina soovin vaadata kava soovijate nimekirja, et valida klient kellele kava koostada.

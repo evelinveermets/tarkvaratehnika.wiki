@@ -15,11 +15,13 @@ Veebikeskkonna arendus koosneb kolmest iteratsioonist, millest igaüks eraldi ko
 
 3. Klient saab valida endale treeneri
 
-4. Klient saab tutvuda näidiskavadega ja hinnakirjaga
+4. Klient saab tutvuda näidiskavadega
 
-5. Klient saab tasuda arve
+5. Klient saab tutvuda hinnakirjaga
 
-6. Klient saab anda tagasisidet
+6. Klient saab tasuda arve
+
+7. Klient saab anda tagasisidet
 
 ###Teenusepakkuja (edaspidi: treener) vaated mock-upidena
 

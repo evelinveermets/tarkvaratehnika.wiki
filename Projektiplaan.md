@@ -19,7 +19,9 @@ Veebikeskkonna arendus koosneb kolmest iteratsioonist, millest igaüks eraldi ko
 
 5. Klient saab tutvuda hinnakirjaga
 
-6. Klient saab anda tagasisidet
+6. Klient saab valida makseviisi
+
+7. Klient saab anda tagasisidet
 
 ###Teenusepakkuja (edaspidi: treener) vaated mock-upidena
 
@@ -61,7 +63,7 @@ Veebikeskkonna arendus koosneb kolmest iteratsioonist, millest igaüks eraldi ko
 Backendi ja frontendi omavaheline integreerimine.
 Kasutaja ja treeneri omavaheline suhtlemisvõimalus.
 Kasutaja ja treeneril võimalus pildi lisamiseks.
-Klient saab tasuda arve
+Arve tasumisel panga funktsionaalsus
 
 
 					

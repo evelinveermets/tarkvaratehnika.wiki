@@ -27,7 +27,7 @@ Veebikeskkonna arendus koosneb kolmest iteratsioonist, millest igaüks eraldi ko
 
 1. Treener saab vaadata talle laekunud klientide küsimustikke
 
-2. Treener saab kontakteeruda kliendiga (võimalikeks lisaküsimusteks)
+2. Treener saab sisestada kava
 
 3. Treener saab edastada personaalselt koostatud kava kliendile
 

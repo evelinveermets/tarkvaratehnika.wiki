@@ -1,4 +1,4 @@
-## Kliendina:
+### Kliendina:
 
 1. Kliendina soovin mugavalt registreerida kasutajaks, et saaksin tellida toitumis- või/ja treeningkava.
 
@@ -29,7 +29,7 @@
 	Task: Tagasiside vormi koostamine ja tagasiside salvestamine andmebaasi.
 
 
-## Treenerina:
+### Treenerina:
 
 1. Treenerina soovin vaadata kava soovijate nimekirja, et valida klient kellele kava koostada.
 

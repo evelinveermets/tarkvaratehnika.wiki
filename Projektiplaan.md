@@ -25,11 +25,13 @@ Veebikeskkonna arendus koosneb kolmest iteratsioonist, millest igaüks eraldi ko
 
 ###Teenusepakkuja (edaspidi: treener) vaated mock-upidena
 
-1. Treener saab vaadata talle laekunud klientide küsimustikke
+1. Treener saab vaadata talle laekunud kava soovijate nimekirja
 
-2. Treener saab sisestada kava
+2. Treener saab valida kava soovija ja vaadata tema küsimustikku
 
-3. Treener saab edastada personaalselt koostatud kava kliendile
+3. Treener saab sisestada kava
+
+4. Treener saab edastada personaalselt koostatud kava kliendile
 
  
 ## 2. Iteratsioon - Veebilehe tegemine, Backend ja Frontend liidestus

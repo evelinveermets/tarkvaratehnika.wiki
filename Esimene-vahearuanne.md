@@ -2,7 +2,7 @@
 
 1. Kliendina soovin mugavalt registreerida kasutajaks, et saaksin tellida toitumis- või/ja treeningkava.
 
-	Taskid: Klienti teavitatakse valede andmete sisestamisel. Kliendi andmete salvestamine andmebaasi.
+	Task: Klienti teavitatakse valede andmete sisestamisel. Kliendi andmete salvestamine andmebaasi.
 
 2. Kliendina soovin sisestada andmeid, et saaksin esitada küsimustiku kava tellimiseks.
 
@@ -45,4 +45,26 @@
 
 4. Treenerina soovin saata kava kliendile, et klient saaks kava kätte.
 
-        Task: Saatmisnupu koostamine ja kava suunamine õigele kliendile.
+	Task: Saatmisnupu koostamine ja kava suunamine õigele kliendile.
+
+### Raport siiani tehtud tööde kohta:
+
+Evelin Veermets - Githubi setup, Trello setup, Spring Booti ja Aureliaga tutvumine
+
+Ly Tempel - HTML lehtede koostamine
+
+Kristel Merilain - HTML lehtede täiendamine
+
+Koostöös: Iganädalased kokkusaamised, et projektiga tekkinud küsimusi ja probleeme lahendada ning ülesandeid jagada. Projektiplaani koostamine. User Storyd ja taskide kirja panemine.
+
+### Tekkinud probleemid/küsimused: 
+1. Panga makselingid, kuidas suunata klient internetipanka ja koostada eeltäidetud maksevorm
+2. Kuidas veebilehele teha kliendi-treeneri vaheline suhtlus?
+3. Treeneri nimel klikates, tuleb alla treeneri kohta tutvustus.
+4. Arve koostamine ja saatmine e-mailile, kuidas teha?
+
+### Lühike ülevaade projekti seisust: 
+Tehtud on enamik HTML lehti. Tehtud on Githubi jne setup.
+
+
+

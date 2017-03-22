@@ -1,4 +1,4 @@
-# Stop``
+# Stop
 Lubadustest mitte kinnipidamine
 Asjade õigeks ajaks või üldse tegemata jätmine
 

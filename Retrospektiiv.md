@@ -13,7 +13,8 @@ Pikemalt asjad ette planeerida
 
 # More
 Omavaheline suhtlus  
-Silmast-silma kokkusaamised, parem tööjaotus  
+Silmast-silma kokkusaamised  
+Parem tööjaotus  
 
 # Less
 Asjade viimasele hetkele jätmine  

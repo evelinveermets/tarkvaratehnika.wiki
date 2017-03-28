@@ -42,19 +42,18 @@ Veebikeskkonna arendus koosneb kolmest iteratsioonist, millest igaüks eraldi ko
 3. Arve tasumise/mitte tasumise registreerimine
 
 
-###Kasutaja sisselogimine ja registreerimine
+### Kasutaja sisselogimine ja registreerimine
 					
 1. Registreerimise lehekülje loomine (sisestusväljad: e-mail, parool) 
 
 2. Kasutaja autentimine (veasõnumite edastamine registreerimisel)
 			
-   a. veasõnum vale emaili korra		
+   a. veasõnum vale e-maili korra		
 			
-   b. veasõnum vale kasutajanime korral
+   b. veasõnum, kui sisestatud e-mailiga on juba kasutaja registreeritud
 
 3. Sisselogimislehekülje loomine (sisestusväljad: e-mail, parool)
 
-4. Teavitussõnumi lisamine
 
 
 ## 3. Iteratsioon - API Mailchimp, Sendsmaily

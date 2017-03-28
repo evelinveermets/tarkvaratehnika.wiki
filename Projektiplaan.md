@@ -21,9 +21,7 @@ Veebikeskkonna arendus koosneb kolmest iteratsioonist, millest igaüks eraldi ko
 
 6. Klient saab valida makseviisi
 
-7. Klient saab anda tagasisidet
-
-###Teenusepakkuja (edaspidi: treener) vaated mock-upidena
+### Teenusepakkuja (edaspidi: treener) vaated mock-upidena
 
 1. Treener saab vaadata talle laekunud kava soovijate nimekirja
 
@@ -35,15 +33,13 @@ Veebikeskkonna arendus koosneb kolmest iteratsioonist, millest igaüks eraldi ko
 
  
 ## 2. Iteratsioon - Veebilehe tegemine, Backend ja Frontend liidestus
-###Veebilehe esialgse UI loomine kliendile.
+### Veebilehe esialgse UI loomine kliendile.
 
 1. Küsimustiku loomine veebilehele
 
 2. Küsimustikku sisestatud andmete salvestamine
 
-3. Arve koostamine ja saatmine kliendile
-
-4. Arve tasumise/mitte tasumise registreerimine
+3. Arve tasumise/mitte tasumise registreerimine
 
 
 ###Kasutaja sisselogimine ja registreerimine

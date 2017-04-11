@@ -6,8 +6,11 @@ Saime tööle tehnilise stacki, lõime omale andmebaasi, parandasime front-endi,
 
 ## Iga liikme tehtud töö, mida ta kavatseb teha tulevikus teisiti ning millised probleemid tekkisid?
 Kristel Merilain:
+
 Ly Tempel:
+
 Evelin Veermets:
+
 
 ## Millised on eesmärgid 3. iteratsiooniks?
 Viia lõpuni teises iteratsioonis tegemata jäänud töö: küsimustiku andmete salvestamine ja treenerile täidetud küsimustike ja klientide nimekirja kuvamine, registreerimisel veasõnumite kuvamine (parooli vastavuse kontroll, juba olemasoleva e-mailiga registreerides tuleb kasutajale nähtav veateade, reeglitega nõustumise kontroll), anda treenerile võimalus koostatud kava keskkonda üles laadida ja kliendil antud kava vaadata, arve tasumise registreerimine manuaalselt. Samuti soovime parandada veebilehe disaini ja muuta selle ülesehitust loogilisemaks. Kui aega üle jääb, siis teha kasutaja ja treeneri omavaheline suhtlemisvõimalus ja pildi üles laadimise võimalus.

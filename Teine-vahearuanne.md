@@ -13,7 +13,15 @@ Evelin Veermets:
 
 
 ## Millised on eesmärgid 3. iteratsiooniks?
-Viia lõpuni teises iteratsioonis tegemata jäänud töö: küsimustiku andmete salvestamine ja treenerile täidetud küsimustike ja klientide nimekirja kuvamine, registreerimisel veasõnumite kuvamine (parooli vastavuse kontroll, juba olemasoleva e-mailiga registreerides tuleb kasutajale nähtav veateade, reeglitega nõustumise kontroll), anda treenerile võimalus koostatud kava keskkonda üles laadida ja kliendil antud kava vaadata, arve tasumise registreerimine manuaalselt. Samuti soovime parandada veebilehe disaini ja muuta selle ülesehitust loogilisemaks. Kui aega üle jääb, siis teha kasutaja ja treeneri omavaheline suhtlemisvõimalus ja pildi üles laadimise võimalus.
+Viia lõpuni teises iteratsioonis tegemata jäänud töö: 
+- küsimustiku andmete salvestamine,
+- kliendil oma sisestatud tellimuse andmete vaatamine,
+- treenerile täidetud küsimustike ja klientide nimekirja kuvamine
+- anda treenerile võimalus koostatud kava keskkonda üles laadida ja kliendil antud kava vaadata
+- registreerimisel veasõnumite kuvamine (parooli vastavuse kontroll, juba olemasoleva e-mailiga registreerides tuleb kasutajale nähtav veateade, reeglitega nõustumise kontroll)
+- arve tasumise registreerimine manuaalselt. 
+
+Samuti soovime parandada veebilehe disaini ja muuta selle ülesehitust loogilisemaks.
 
 ## Tekkinud probleemid/küsimused:
 - Kuidas teha Aurelias chatboxi/mailboxi

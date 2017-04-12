@@ -2,6 +2,7 @@
 Esimese iteratsiooni lõpuks olid meil tehtud ainult esialgne HTML ja CSS. Teiseks iteratsiooniks seadsime eesmärgiks luua andmebaas, kasutajate registreerimine ja sisselogimine, täidetud küsimustike salvestamine ning arve tasumise registreerimine.
 
 ## Mis tegelikult valmis sai? Mis jäi tegemata?
+
 Saime tööle tehnilise stacki, lõime omale andmebaasi, parandasime front-endi, viisime esimeses iteratsioonis kirjutatud koodi Aureliasse. Saime tööle registreerimise ja sisselogimise ning arendasime back-endi. Tegemata jäi täidetud küsimustike salvestamine, treenerile kavasoovijate nimekirja ja täidetud küsimustike kuvamine ning arve tasumise registreerimine.
 
 ## Iga liikme tehtud töö, mida ta kavatseb teha tulevikus teisiti ning millised probleemid tekkisid?
@@ -11,7 +12,11 @@ Minu jaoks oli kõige problemaatilisem tehnilise stacki ülesse seadmine ja andm
 Kolmandas iteratsioonis kavatsen teha teisiti seda, et ei lükka enam edasi projektiga tegelemist. Kui ühist kokkulepitud aega tiimisiseselt pole võimalik leida, siis üritan tegeleda tekkinud murede lahendamisega iseseisvalt. Samuti arvan, et kolmandas iteratsioonis oleks vajalik korrektne tööjaotus tiimiliikmete vahel, et vältida olukorda, kus teised tiimiliikmed ei saa midagi teha, kui mõni asi on tegemata. Samuti pakuksin välja selle, et iga tiimiliige laeks koheselt tehtud töö giti, et teised tiimiliikmed saaksid vaadata tehtud tööd ja sealt iseseisvalt tehtud tööd edasi arendada.
 Veel üheks lahendamata probleemiks, mille soovisin tehtud saada on galerii näidiskavadega, mis töötaks aurelias ning küsimustike andmete salvestamine andmebaasi."
 
-Ly Tempel:
+Ly Tempel: "Leppisime esimeses iteratsioonis kokku, et üks tiimiliige tutvub Aurelia ja Spring Bootiga ning nende seadistamisega ja pärast aitab ka teistel tiimiliikmetel tehnilist stacki seadistada. Erinevate asjaolude kokkulangemisel ei õnnestunud meil aga kuidagi ühist kokkusaamisaega nende seadistamiseks leida ja lõpuks tegin ise meie tiimile algse Aurelia projekti ja laadisin selle git'i üles. Seejärel tõstsin tavalise HTML ja CSS koodi Aureliasse ja parandasin front-endi. Laadisin omale arvutisse MariaDB ja HeidiSQL ning lõin algse andmebaasi. Samuti seadistasin iseseisvalt Spring Booti, mis võttis palju aega erinevate seadistamisel esilekerkinud probleemide tõttu. Seejärel tegelesin back-endiga: tehtud said kõik andmebaaside klassid ning service klass, lisatud 2 andmebaasi päringut (registreerimine ja sisse logimine) ja need ka front-endiga ühendatud. Samuti tegin veel pisimuudatusi veebilehe disainis ja lisasin lehtedele väljalogimise võimaluse. 
+
+Põhilised probleemid, mis esinesid, tulenesidki tehnilise stacki seadistamisest ja tiimitöö halvast korraldusest. 
+
+Kolmandas iteratsioonis hakkan kohe iteratsiooni alguses tööd tegema, sest viimasele minutile suure koormuse jätmine polnud kindlasti hea mõte. Samuti tuleks tiimitööd parandada ja ülesandeid paremini ära jagada, et kellegi töö ei seisaks teiste tiimiliikmete taga ja jõuaksime kõik planeeritu ka tehtud."
 
 Evelin Veermets:
 
@@ -20,13 +25,12 @@ Evelin Veermets:
 Viia lõpuni teises iteratsioonis tegemata jäänud töö: 
 - küsimustiku andmete salvestamine,
 - kliendil oma sisestatud tellimuse andmete vaatamine,
-- treenerile täidetud küsimustike ja klientide nimekirja kuvamine
-- anda treenerile võimalus koostatud kava keskkonda üles laadida ja kliendil antud kava vaadata
-- registreerimisel veasõnumite kuvamine (parooli vastavuse kontroll, juba olemasoleva e-mailiga registreerides tuleb kasutajale nähtav veateade, reeglitega nõustumise kontroll)
+- treenerile täidetud küsimustike ja klientide nimekirja kuvamine,
+- anda treenerile võimalus koostatud kava keskkonda üles laadida ja kliendil antud kava vaadata,
+- registreerimisel veasõnumite kuvamine (parooli vastavuse kontroll, juba olemasoleva e-mailiga registreerides tuleb kasutajale nähtav veateade, reeglitega nõustumise kontroll),
 - arve tasumise registreerimine manuaalselt. 
 
 Samuti soovime parandada veebilehe disaini ja muuta selle ülesehitust loogilisemaks.
 
 ## Tekkinud probleemid/küsimused:
-- Kuidas teha Aurelias chatboxi/mailboxi
 - Tööjaotus

@@ -18,7 +18,9 @@ Põhilised probleemid, mis esinesid, tulenesidki tehnilise stacki seadistamisest
 
 Kolmandas iteratsioonis hakkan kohe iteratsiooni alguses tööd tegema, sest viimasele minutile suure koormuse jätmine polnud kindlasti hea mõte. Samuti tuleks tiimitööd parandada ja ülesandeid paremini ära jagada, et kellegi töö ei seisaks teiste tiimiliikmete taga ja jõuaksime kõik planeeritu ka tehtud."
 
-Evelin Veermets:
+Evelin Veermets: “Teises iteratsioonis oli minu roll võrreldes teiste tiimiliimetega vähene. Kuna minul oli ainsana seadistatud kogu tehniline stack, siis minu ülesandeks oleks olnud ka teiste abistamine selles, aga paraku ajaliste ressursside puudumise tõttu tegeles iga liige sellega ise. Küll aga said teised sellega tulemuslikult hakkama ning tänaseks on olemas töötav projekt. 
+Minu teise iteratsiooni tegevusteks olid pigem jooksvate küsimuste ja ülesannete lahendamine - meeskonna aruande sh. Spring Burn Chartide jms koostamine. Lisaks tegelesin projekti ehk veebilehe loogika arendamisega ning püüdsin esimeses iteratsioonis loodud html.-i muuta kasutajasõbralikumaks. Teises itearatsioonis täitsin esimesest iteratsioonis jäänud puudujäägid, muu hulgas puudu olnud tekstid veebilehelt.
+Minu plaaniks kolmandas iteratsioonis on arendada veebilehe loogikat, muutes seda mugavamaks kasutajale ning rakendada seal juures ka mitmeid oluliste disaini elementide muudatusi. Lisaks tahan rohekm süveneda meie back-endi töösse ning anda endast maksimumi, et kolmanda iteratsiooni lõpuks oleks meil perfektselt töötav projekt. Selle saavutamiseks pean tõstma oma panust ning peame veelgi edendama oma tiimi koostööd."
 
 
 ## Millised on eesmärgid 3. iteratsiooniks?

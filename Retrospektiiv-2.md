@@ -9,7 +9,7 @@ Valmis töö kohene üleslaadimine Giti
 
 # Keep
 Ühised kokkusaamised     
-Pikemalt asjad ette planeerida     
+Asjade pikemalt ette planeerimine     
 
 # More
 Omavaheline suhtlus  

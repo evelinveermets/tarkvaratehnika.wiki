@@ -1,6 +1,7 @@
 # Stop
-Lubadustest mitte kinnipidamine  
-Asjade õigeks ajaks või üldse tegemata jätmine  
+Lubadustest mitte kinnipidamine   
+Asjade õigeks ajaks või üldse tegemata jätmine   
+Asjade viimasele hetkele lükkamine     
 
 # Start
 Kindlate tähtaegade märkimine  

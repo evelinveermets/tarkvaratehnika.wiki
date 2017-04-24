@@ -1,21 +1,20 @@
 # Stop
 Lubadustest mitte kinnipidamine   
 Asjade õigeks ajaks või üldse tegemata jätmine   
-Asjade viimasele hetkele lükkamine     
+Asjade viimasele hetkele lükkamine      
 
 # Start
-Kindlate tähtaegade märkimine  
-Kindlate kokkulepete sõlmimine  
-Vajadusel online meetingud  
-Pikemalt asjad ette planeerida  
 
 # Keep
-Ühised kokkusaamised  
+Ühised kokkusaamised     
+Pikemalt asjad ette planeerida     
 
 # More
 Omavaheline suhtlus  
 Silmast-silma kokkusaamised  
 Parem tööjaotus  
+Kindlate kokkulepete sõlmimine   
+Kindlate tähtaegade märkimine   
 
 # Less
 Asjade viimasele hetkele jätmine  

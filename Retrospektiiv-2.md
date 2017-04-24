@@ -19,4 +19,4 @@ Kindlate kokkulepete sõlmimine
 Kindlate tähtaegade märkimine   
 
 # Less
-Asjade viimasele hetkele jätmine  
+Ühe inimese töödega ülekoormamine   

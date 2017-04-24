@@ -14,7 +14,6 @@ Asjade pikemalt ette planeerimine
 # More
 Omavaheline suhtlus  
 Silmast-silma kokkusaamised  
-Parem tööjaotus  
 Kindlate kokkulepete sõlmimine   
 Kindlate tähtaegade märkimine   
 

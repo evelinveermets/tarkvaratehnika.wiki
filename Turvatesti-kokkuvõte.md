@@ -1,2 +1,8 @@
 Kontrollisime enda projekti turvalisust.
-Lisasime url-i ../?id=7 ja antud id-ga kasutaja andmeid ei kuvatud. Seega on see turvaline, kuna siis ei pääse kasutaja teiste andmetele ligi.
+Proovisime lehele sisse logimata pääseda ligi kasutaja andmetele kasutades:
+a)  url-i ../?id=7; 
+b) konkreetse kasutaja kasutajanime ja parooli
+
+Antud id ja andmetega kasutajte infot ei kuvatud. Seega on tegu turvaliselt ülesehitatud lehega. 
+
+Lisaks katsetasime ka seda, et url.-i kaudu ei saaks muuta POST funktsioone.

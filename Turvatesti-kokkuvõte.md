@@ -1,4 +1,4 @@
-Kontrollisime enda projekti turvalisust.//
+Kontrollisime enda projekti turvalisust.##
 Proovisime lehele sisse logimata pääseda ligi kasutaja andmetele kasutades: //
 a)  url-i ../?id=7; //
 b) konkreetse kasutaja kasutajanime ja parooli//

@@ -1,0 +1,41 @@
+## Mis seisust me alustasime seda iteratsiooni ja mis olid eesmärgid?
+Kolmandat iteratsiooni alustades oli meil olemas töötav tehniline stack, ühendus andmebaasiga, suur osa backendist ja backend oli frontendiga ka ühendatud. Veebilehele oli võimalik kasutajat registreerida ning sisse ja välja logida, seejuures treenerite andmed, küsimustikud ja hinnakiri olid hard coded, mitte ei tulnud andmebaasist.
+
+Eesmärgiks oli lõpetada 2. iteratsioonis tegemata jäänud töö:
+- küsimustiku andmete salvestamine,
+- kliendil oma sisestatud tellimuse andmete vaatamine,
+- treenerile täidetud küsimustike ja klientide nimekirja kuvamine,
+- anda treenerile võimalus koostatud kava keskkonda üles laadida ja kliendil antud kava vaadata,
+- registreerimisel veasõnumite kuvamine (parooli vastavuse kontroll, juba olemasoleva e-mailiga registreerides tuleb kasutajale nähtav veateade, reeglitega nõustumise kontroll),
+- arve tasumise registreerimine manuaalselt.
+
+## Mis tegelikult valmis sai? Mis jäi tegemata?
+Saime tehtud kõik, mida olime 2. iteratsiooni lõpus eesmärgiks seadnud ehk:
+- küsimused tulevad andmebaasist, mitte ei ole hard coded, ja küsimuste vastused salvestuvad andmebaasi
+- klient saab "Minu konto" all vaadata enda esitatud tellimusi
+- treener näeb nimekirja klientidest, kes on talle tellimuse esitanud ja näeb nende esitatud vastuseid
+- treener saab koostatud kava veebilehele .pdf failina üles laadida ja klient saab seda kava vaadata
+- ...
+
+Lisaks lisasime näidiskavadega tutvumise võimaluse galeriina ja lehele "Treenerid" tulevad treenerite andmed ja lehele "Telli kava" tuleb hinnakiri andmebaasist, mitte ei ole need staatiliselt lehele kirjutatud. 
+
+Kuna põhirõhk läks backendile ja andmebaasile, siis ei jõudnud me nii palju disaini poolega tegeleda, kui oleks soovinud.
+
+
+## Iga liikme iteratsiooni jooksul tehtud töö ning millised probleemid tekkisid?
+
+Kristel Merilain:
+
+Ly Tempel:
+
+Evelin Veermets: 
+
+
+## Kokkuvõte projekti jooksul tehtud tööst:
+
+Meie projekti puhul kehtib kindlasti ütlus "Alguses ei saa vedama, pärast pidama", sest 1. iteratsioonis jõudsime liiga vähe, 2. iteratsioonis juba rohkem, kuid oleks saanud paremini ja 3. iteratsiooni jaoks jäi eelneva tõttu väga palju tööd, kuid kõik lõppes õnnelikult ja saime oma asjad tehtud ning soovime, et oleks jäänud rohkem aega nö. nice-to-have asjade tegemiseks, et veebilehe kasutamist kasutajasõbralikumaks ja sujuvamaks muuta.
+
+Ka tiimitöö kohta võib öelda, et õppisime oma vigadest ning lõpuks hakkasime palju rohkem Scrumi põhimõtteid järgima - jaotasime ülesandeid paremini omavahel ära ja määrasime kindlaid tähtaegu ja saime iga nädal kokku. Tagantjärgi mõtleme, et oleksime võinud tiimitöö paremaks organiseerimiseks kasutada Trellot. Õppisime projekti tegemise käigus palju ja saime väga palju uusi teadmisi.
+
+## Kuidas saaks teenust veel edasi arendada?
+Edasiarendamise võimalusi on palju, kuid kui midagi välja tuua, siis kindlasti tuleks edasi arendada veebilehe disaini, samuti saaks lisada treeneri ja kliendi suhtlemise võimaluse veebikeskkonna kaudu ja oma konto andmetes muudatuste tegemise.

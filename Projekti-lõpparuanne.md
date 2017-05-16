@@ -16,6 +16,7 @@ Saime tehtud kõik, mida olime 2. iteratsiooni lõpus eesmärgiks seadnud ehk:
 - treener näeb nimekirja klientidest, kes on talle tellimuse esitanud ja näeb nende esitatud vastuseid
 - treener saab koostatud kava veebilehele .pdf failina üles laadida ja klient saab seda kava vaadata
 - ...
+- kui klient on kava eest tasunud, märgib veebilehe haldur selle manuaalselt andmebaasi ja see kuvatakse treenerile. Kui kava eest on tasumata, on tellija real maksmise aeg "Ei ole makstud".
 
 Lisaks lisasime näidiskavadega tutvumise võimaluse galeriina ja lehele "Treenerid" tulevad treenerite andmed ja lehele "Telli kava" tuleb hinnakiri andmebaasist, mitte ei ole need staatiliselt lehele kirjutatud. 
 

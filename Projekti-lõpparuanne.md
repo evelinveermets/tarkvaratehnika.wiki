@@ -26,7 +26,8 @@ Kuna põhirõhk läks backendile ja andmebaasile, siis ei jõudnud me nii palju 
 ## Iga liikme iteratsiooni jooksul tehtud töö ning millised probleemid tekkisid?
 
 Kristel Merilain:
-
+Teises iteratsioonis tegelesin mina galerii ja treeneri sisse ja väljalogimisega. Kuna plaan oli teha treenerile eraldi sisselogimise lehekülg, siis alustasin html ja css lehe tegemisest. Peale seda lisasin sinna leheküljele juurde sisselogimise ja väljalogimise funktsionaalsuse. Kui see oli tehtud siis alustasin galeriiga. Mida ei saanud eelmises iteratsioonis valmis. Kahjuks oli sellega palju muresid, kuna aurelia ei lasknud tavalist html ja js galeriid teha. Proovisin erinevaid variante kuidas teha ja kas on aurelial mingi oma plugin olemas galerii jaoks. Kahjuks seda ma ka internetist ei leidnud. Seega sai tehtud täiesti tavaline basic piltidega galerii lehekülg. 
+Minu suurimaks mureks selle projekti juures ongi olnud see, et alguses ei saanud ma aru mis on üldse ja miks on meil vaja aureliat ja spring booti. Samuti ei saanud ma ka aru kuidas neid täpselt ühendada ning materjali nende kohta oli ka internetis üsna vähe.  See saigi oluliseks takistuseks meie projektile, kuna teise iteratsiooni lõpupoole saime alles aurelia ja spring booti paigaldatud. Kui aurelia ja spring said paigaldatud siis läks töö edasi kiiremini juba.
 Ly Tempel:
 
 Evelin Veermets: 

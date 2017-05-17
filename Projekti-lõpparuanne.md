@@ -25,13 +25,40 @@ Kuna põhirõhk läks backendile ja andmebaasile, siis ei jõudnud me nii palju 
 
 ## Iga liikme iteratsiooni jooksul tehtud töö ning millised probleemid tekkisid?
 
-Kristel Merilain:
+_**Kristel Merilain:**_
 Teises iteratsioonis tegelesin mina galerii ja treeneri sisse ja väljalogimisega. Kuna plaan oli teha treenerile eraldi sisselogimise lehekülg, siis alustasin html ja css lehe tegemisest. Peale seda lisasin sinna leheküljele juurde sisselogimise ja väljalogimise funktsionaalsuse. Kui see oli tehtud siis alustasin galeriiga. Mida ei saanud eelmises iteratsioonis valmis. Kahjuks oli sellega palju muresid, kuna aurelia ei lasknud tavalist html ja js galeriid teha. Proovisin erinevaid variante kuidas teha ja kas on aurelial mingi oma plugin olemas galerii jaoks. Kahjuks seda ma ka internetist ei leidnud. Seega sai tehtud täiesti tavaline basic piltidega galerii lehekülg. 
 Minu suurimaks mureks selle projekti juures ongi olnud see, et alguses ei saanud ma aru mis on üldse ja miks on meil vaja aureliat ja spring booti. Samuti ei saanud ma ka aru kuidas neid täpselt ühendada ning materjali nende kohta oli ka internetis üsna vähe.  See saigi oluliseks takistuseks meie projektile, kuna teise iteratsiooni lõpupoole saime alles aurelia ja spring booti paigaldatud. Kui aurelia ja spring said paigaldatud siis läks töö edasi kiiremini juba. Suurimateks muredeks oligi minul aurelia poolepealt, kuna paljusi asju mida tavalises serveris teha oleks saanud(html ja js) ei saanud ma aurelia projektis teha. Kahjuks leidus ka aurelia kohta üsna vähe infot internetis.   
 
-Ly Tempel:
 
-Evelin Veermets: Minu peamiseks ülesanneteks viimases iteratsioonis olid sisselogimisel ja registreerimisel esinevate veateadete kuvamine. Tehes seda varasemalt õpitud valideerimissüsteemi järgi, see paraku ebaõnnestus - põhjuseks aurelia iseärasused. Pärast pika nokitsesmist selle kallal leidsin lõpuks aurelia oma valideerimis funktsioonid, kuid ka nendega esines mitmeid probleeme. Nii selle iteratsiooni kui ka kogu projekti osas olen samal arvamusel, kui Kristel, et aurelia kohta on internetis väga vähe informatsiooni ning ei praktikumides ega loengutes ka neil teemadel ei räägita. 
+
+_**Ly Tempel:**_
+Selles iteratsioonis tegelesin peamiselt backendiga ja selle front-endiga ühendamisega, samuti tuli jooksvalt täiendada andmebaasitabeleid. Lisasin veebilehele palju uut funktsionaalsust: 
+
+**Kliendi vaates:**
+- kliendi avalehele tervitus sellele inimesele, kes on parasjagu sisse logitud; 
+
+- "Minu konto" lehel kliendi esitatud tellimuste kuvamine (mis tootega on tegu, toote maksumus, millal tellimus esitatud, kui tasutud, siis millal, milliselt treenerilt tellitud, link tootele, kui treener on selle toote esitanud); 
+
+- lisasin päringu selle jaoks, et treenerite andmed tuleksid andmebaasist, mitte ei oleks lehele hard coded; 
+
+- hinnakirja puhul samuti, tegin päringu selleks, et tooted ja nende andmed tuleksid andmebaasist; 
+
+- veel sain tehtud küsimuste ankeedi pärimise andmebaasist ja veebilehel kuvamise ning kliendi vastuste salvestamise.
+
+**Treeneri vaates:**
+- treeneri vaates on samuti avalehel tervitustekst treenerile, kes parasjagu sisse on logitud ning kavasoovijate arv, kellele ei ole juba kava esitatud; 
+
+- lisaks sain valmis klientide nimekirja (nimi, sünniaeg, toote nimetus, tellimuse esitamise aeg, maksmise aeg, kui see on olemas ja kas kliendile on juba kava esitatud või mitte) pärimise andmebaasist ja selle kuvamise lehel "Tellijad";
+
+- kui treener kliendi nime peale vajutab, suunatakse ta vastuste lehele, kus on näha küsimused ja kliendi vastused nendele küsimustele;
+
+- samuti saab treener vastuste lehel laadida üles kava URL'i, mis kuvatakse seejärel kliendile "Minu konto" all tellimuse juures.
+
+Natuke jõudsin ka veebilehe disaini ja loogilisust parandada, aga see oli pigem teisejärguline.
+
+
+
+_**Evelin Veermets:**_ Minu peamiseks ülesanneteks viimases iteratsioonis olid sisselogimisel ja registreerimisel esinevate veateadete kuvamine. Tehes seda varasemalt õpitud valideerimissüsteemi järgi, see paraku ebaõnnestus - põhjuseks aurelia iseärasused. Pärast pika nokitsesmist selle kallal leidsin lõpuks aurelia oma valideerimis funktsioonid, kuid ka nendega esines mitmeid probleeme. Nii selle iteratsiooni kui ka kogu projekti osas olen samal arvamusel, kui Kristel, et aurelia kohta on internetis väga vähe informatsiooni ning ei praktikumides ega loengutes ka neil teemadel ei räägita. 
 
 
 ## Kokkuvõte projekti jooksul tehtud tööst:

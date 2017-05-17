@@ -10,15 +10,15 @@ Eesmärgiks oli lõpetada 2. iteratsioonis tegemata jäänud töö:
 - arve tasumise registreerimine manuaalselt.
 
 ## Mis tegelikult valmis sai? Mis jäi tegemata?
-Saime tehtud kõik, mida olime 2. iteratsiooni lõpus eesmärgiks seadnud ehk:
+Saime tehtud peaaegu kõik, mida olime 2. iteratsiooni lõpus eesmärgiks seadnud ehk:
 - küsimused tulevad andmebaasist, mitte ei ole hard coded, ja küsimuste vastused salvestuvad andmebaasi
 - klient saab "Minu konto" all vaadata enda esitatud tellimusi
 - treener näeb nimekirja klientidest, kes on talle tellimuse esitanud ja näeb nende esitatud vastuseid
-- treener saab koostatud kava veebilehele .pdf failina üles laadida ja klient saab seda kava vaadata
-- ...
+- treener saab koostatud kava URLi veebilehele üles laadida ja klient saab selle kava linki vaadata
 - kui klient on kava eest tasunud, märgib veebilehe haldur selle manuaalselt andmebaasi ja see kuvatakse treenerile. Kui kava eest on tasumata, on tellija real maksmise aeg "Ei ole makstud".
 
 Lisaks lisasime näidiskavadega tutvumise võimaluse galeriina ja lehele "Treenerid" tulevad treenerite andmed ja lehele "Telli kava" tuleb hinnakiri andmebaasist, mitte ei ole need staatiliselt lehele kirjutatud. 
+
 
 Kuna põhirõhk läks backendile ja andmebaasile, siis ei jõudnud me nii palju disaini poolega tegeleda, kui oleks soovinud.
 

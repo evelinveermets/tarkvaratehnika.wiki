@@ -31,7 +31,7 @@ Minu suurimaks mureks selle projekti juures ongi olnud see, et alguses ei saanud
 
 Ly Tempel:
 
-Evelin Veermets: 
+Evelin Veermets: Minu peamiseks ülesanneteks viimases iteratsioonis olid sisselogimisel ja registreerimisel esinevate veateadete kuvamine. Tehes seda varasemalt õpitud valideerimissüsteemi järgi, see paraku ebaõnnestus - põhjuseks aurelia iseärasused. Pärast pika nokitsesmist selle kallal leidsin lõpuks aurelia oma valideerimis funktsioonid, kuid ka nendega esines mitmeid probleeme. Nii selle iteratsiooni kui ka kogu projekti osas olen samal arvamusel, kui Kristel, et aurelia kohta on internetis väga vähe informatsiooni ning ei praktikumides ega loengutes ka neil teemadel ei räägita. 
 
 
 ## Kokkuvõte projekti jooksul tehtud tööst:

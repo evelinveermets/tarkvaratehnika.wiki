@@ -1,4 +1,4 @@
-Koostasime kliendiküsitluse 7 küsimusega enda loodud veebirakenduse kohta. Vastasid 32 inimest. 
+Koostasime kliendiküsitluse 7 küsimusega enda loodud veebirakenduse kohta. Vastanute hulk: 32 inimest. Küsimused olid loodud ennekõike disainist ja kasutajamugavusest lähtuvalt. Küsitluse küsimused ning tulemused on näha alljärgnevatel diagrammidel.
 ![Kysimus 1](https://preview.ibb.co/mVfnLk/kysimus_1.png)
 ![Kysimus 2](https://image.ibb.co/cg1oRQ/kysimus_2.png)
 ![Kysimus 3](https://preview.ibb.co/mWN6D5/kysimus_3.png)

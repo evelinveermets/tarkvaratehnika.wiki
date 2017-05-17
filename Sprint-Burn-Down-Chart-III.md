@@ -1,1 +1,1 @@
-![Sprint Burn Down Chart III](https://ibb.co/cF6GD5)
+https://ibb.co/cF6GD5

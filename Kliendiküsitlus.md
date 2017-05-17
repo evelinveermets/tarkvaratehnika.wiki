@@ -1,4 +1,4 @@
-Koostasime kliendiküsitluse 7 küsimusega enda loodud veebirakenduse kohta. Vastanute hulk: 32 inimest. Küsimused olid loodud ennekõike disainist ja kasutajamugavusest lähtuvalt. Küsitluse küsimused ning tulemused on näha alljärgnevatel diagrammidel.
+Koostasime kliendiküsitluse 7 küsimusega enda loodud veebirakenduse kohta. Vastanute hulk: 32 inimest. Küsimused olid loodud ennekõike disainist ja kasutajamugavusest lähtuvalt. Küsimuste juurde olid lisatud pildid meie veebikeskkonnast. Küsitluse küsimused ning tulemused on näha alljärgnevatel diagrammidel.
 ![Kysimus 1](https://preview.ibb.co/mVfnLk/kysimus_1.png)
 ![Kysimus 2](https://image.ibb.co/cg1oRQ/kysimus_2.png)
 ![Kysimus 3](https://preview.ibb.co/mWN6D5/kysimus_3.png)
@@ -9,4 +9,6 @@ Koostasime kliendiküsitluse 7 küsimusega enda loodud veebirakenduse kohta. Vas
 Mõlemat soovis tellida : 11 inimest   
 Treeningkava: 6 inimest   
 Toitumiskava: 8 inimest   
-Kumbagi: 7 inimest   
+Ei soovi kumbagi: 7 inimest   
+
+Lisaks oli küsitluses osalejatel võimalik kommenteerida kogu teenust või keskkonda ning mitmeid kommentaare võtsime kohe ka arvesse ning viisime muudatused sisse. Parandasime mõningaid disaini ja mugavusfaktoreid.

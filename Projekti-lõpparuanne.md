@@ -21,6 +21,7 @@ Lisaks lisasime näidiskavadega tutvumise võimaluse galeriina ja lehele "Treene
 
 
 Kuna põhirõhk läks backendile ja andmebaasile, siis ei jõudnud me nii palju disaini poolega tegeleda, kui oleks soovinud.
+Lisaks vajaks veidi edasist tööd ka kasutaja andmete valideerimine - paroolide, e-mailide jms korrektsuse kontrollimine ning sellekohaste veateadete kuvamine vajadusel.
 
 
 ## Iga liikme iteratsiooni jooksul tehtud töö ning millised probleemid tekkisid?

@@ -1,0 +1,1 @@
+Meie projekti on 3Fit. See on suunatud kõikidele treening- ja toitumiskava huvilistele. 
